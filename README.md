@@ -3,15 +3,15 @@
 Application Python + **Gurobi** + **Streamlit** composée de **7 modules interconnectés**, un par membre du groupe.
 Chaque module utilise les résultats des modules précédents.
 
-| Module | Responsable | Question traitée | Modèle | Utilise | Transmet à |
-|---|---|---|---|---|---|
-| M1 Antennes | Membre 1 | Quelles antennes installer pour couvrir tous les quartiers ? | **PLNE** (couverture) | données | M2, M3 |
-| M2 Rattachement | Membre 2 | À quelle antenne rattacher chaque quartier (capacité des antennes) ? | **PLNE** (affectation) | M1 | M3, M4, M7 |
-| M3 Installation | Membre 3 | Dans quel ordre installer les antennes (équipes, budget par semaine) ? | **PLNE** (ordonnancement) | M1, M2 | — |
-| M4 Transport | Membre 4 | Vers quel data center envoyer le trafic de chaque antenne ? | **PL** (transport) | M2 | M5, M7 |
-| M5 Serveurs | Membre 5 | Combien de serveurs acheter par trimestre, ou louer du cloud ? | **PLM** (planification) | M4 | M6 |
-| M6 Énergie | Membre 6 | Quelle énergie acheter (STEG, solaire, groupe) sous un plafond de CO2 ? | **PL** (mélange) | M5 | — |
-| M7 Secours | Membre 7 | Quels sites équiper de batteries / groupes de secours avec un budget limité ? | **PLNE** (sac à dos) | M2, M4 | — |
+| Module | Question traitée | Modèle | Utilise | Transmet à |
+|---|---|---|---|---|
+| M1 Antennes | Quelles antennes installer pour couvrir tous les quartiers ? | **PLNE** (couverture) | données | M2, M3 |
+| M2 Rattachement | À quelle antenne rattacher chaque quartier (capacité des antennes) ? | **PLNE** (affectation) | M1 | M3, M4, M7 |
+| M3 Installation | Dans quel ordre installer les antennes (équipes, budget par semaine) ? | **PLNE** (ordonnancement) | M1, M2 | — |
+| M4 Transport | Vers quel data center envoyer le trafic de chaque antenne ? | **PL** (transport) | M2 | M5, M7 |
+| M5 Serveurs | Combien de serveurs acheter par trimestre, ou louer du cloud ? | **PLM** (planification) | M4 | M6 |
+| M6 Énergie | Quelle énergie acheter (STEG, solaire, groupe) sous un plafond de CO2 ? | **PL** (mélange) | M5 | — |
+| M7 Secours | Quels sites équiper de batteries / groupes de secours avec un budget limité ? | **PLNE** (sac à dos) | M2, M4 | — |
 
 ```
 M1 Antennes ──► M2 Rattachement ──► M4 Transport ──► M5 Serveurs ──► M6 Énergie
@@ -55,13 +55,13 @@ donnees.py            lecture des données CSV / Excel / JSON
 tester_module.py      test d'un module en console
 modules/
   commun.py           fonctions communes (création du modèle Gurobi, taille du modèle)
-  m1_couverture.py    Membre 1
-  m2_affectation.py   Membre 2
-  m3_installation.py  Membre 3
-  m4_transport.py     Membre 4
-  m5_serveurs.py      Membre 5
-  m6_energie.py       Membre 6
-  m7_secours.py       Membre 7
+  m1_couverture.py    
+  m2_affectation.py   
+  m3_installation.py  
+  m4_transport.py     
+  m5_serveurs.py      
+  m6_energie.py       
+  m7_secours.py       
 data/                 zones.csv, sites.csv, datacenters.csv, energie.csv, params.json, donnees.xlsx, donnees.json
 rapport/              compte rendu (Word et PDF)
 ```

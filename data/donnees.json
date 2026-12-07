@@ -1,0 +1,301 @@
+{
+ "zones": [
+  {
+   "id": "Z01",
+   "nom": "Tunis Centre",
+   "lat": 36.8008,
+   "lon": 10.18,
+   "trafic_mbps": 1900
+  },
+  {
+   "id": "Z02",
+   "nom": "Bab Saadoun",
+   "lat": 36.81,
+   "lon": 10.158,
+   "trafic_mbps": 900
+  },
+  {
+   "id": "Z03",
+   "nom": "El Menzah",
+   "lat": 36.84,
+   "lon": 10.17,
+   "trafic_mbps": 1100
+  },
+  {
+   "id": "Z04",
+   "nom": "Ennasr",
+   "lat": 36.86,
+   "lon": 10.165,
+   "trafic_mbps": 1700
+  },
+  {
+   "id": "Z05",
+   "nom": "Ariana",
+   "lat": 36.8625,
+   "lon": 10.1956,
+   "trafic_mbps": 1300
+  },
+  {
+   "id": "Z06",
+   "nom": "La Soukra",
+   "lat": 36.88,
+   "lon": 10.25,
+   "trafic_mbps": 1000
+  },
+  {
+   "id": "Z07",
+   "nom": "Lac",
+   "lat": 36.838,
+   "lon": 10.24,
+   "trafic_mbps": 1500
+  },
+  {
+   "id": "Z08",
+   "nom": "La Goulette",
+   "lat": 36.8183,
+   "lon": 10.305,
+   "trafic_mbps": 650
+  },
+  {
+   "id": "Z09",
+   "nom": "La Marsa",
+   "lat": 36.8782,
+   "lon": 10.3247,
+   "trafic_mbps": 1100
+  },
+  {
+   "id": "Z10",
+   "nom": "Le Bardo",
+   "lat": 36.8092,
+   "lon": 10.14,
+   "trafic_mbps": 1200
+  },
+  {
+   "id": "Z11",
+   "nom": "Manouba",
+   "lat": 36.81,
+   "lon": 10.097,
+   "trafic_mbps": 1150
+  },
+  {
+   "id": "Z12",
+   "nom": "Ben Arous",
+   "lat": 36.7531,
+   "lon": 10.2189,
+   "trafic_mbps": 1100
+  },
+  {
+   "id": "Z13",
+   "nom": "El Mourouj",
+   "lat": 36.73,
+   "lon": 10.21,
+   "trafic_mbps": 1400
+  },
+  {
+   "id": "Z14",
+   "nom": "Radès",
+   "lat": 36.7686,
+   "lon": 10.2753,
+   "trafic_mbps": 800
+  },
+  {
+   "id": "Z15",
+   "nom": "Hammam Lif",
+   "lat": 36.73,
+   "lon": 10.34,
+   "trafic_mbps": 850
+  }
+ ],
+ "sites": [
+  {
+   "id": "A1",
+   "nom": "Antenne Kasbah",
+   "lat": 36.8,
+   "lon": 10.172,
+   "cout_kTND": 180,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 30
+  },
+  {
+   "id": "A2",
+   "nom": "Antenne Menzah",
+   "lat": 36.848,
+   "lon": 10.178,
+   "cout_kTND": 200,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 30
+  },
+  {
+   "id": "A3",
+   "nom": "Antenne Ariana",
+   "lat": 36.87,
+   "lon": 10.205,
+   "cout_kTND": 190,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 30
+  },
+  {
+   "id": "A4",
+   "nom": "Antenne Lac",
+   "lat": 36.838,
+   "lon": 10.248,
+   "cout_kTND": 210,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 30
+  },
+  {
+   "id": "A5",
+   "nom": "Antenne Marsa",
+   "lat": 36.87,
+   "lon": 10.315,
+   "cout_kTND": 170,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 25
+  },
+  {
+   "id": "A6",
+   "nom": "Antenne Bardo",
+   "lat": 36.808,
+   "lon": 10.135,
+   "cout_kTND": 175,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 30
+  },
+  {
+   "id": "A7",
+   "nom": "Antenne Ben Arous",
+   "lat": 36.75,
+   "lon": 10.225,
+   "cout_kTND": 185,
+   "rayon_km": 4.5,
+   "capacite_gbps": 4.5,
+   "cout_batterie_kTND": 30
+  },
+  {
+   "id": "A8",
+   "nom": "Antenne Radès",
+   "lat": 36.76,
+   "lon": 10.295,
+   "cout_kTND": 165,
+   "rayon_km": 5.5,
+   "capacite_gbps": 4.0,
+   "cout_batterie_kTND": 25
+  },
+  {
+   "id": "A9",
+   "nom": "Antenne Manouba",
+   "lat": 36.805,
+   "lon": 10.1,
+   "cout_kTND": 150,
+   "rayon_km": 4.0,
+   "capacite_gbps": 3.0,
+   "cout_batterie_kTND": 20
+  },
+  {
+   "id": "A10",
+   "nom": "Antenne Goulette",
+   "lat": 36.825,
+   "lon": 10.295,
+   "cout_kTND": 140,
+   "rayon_km": 4.0,
+   "capacite_gbps": 3.0,
+   "cout_batterie_kTND": 20
+  },
+  {
+   "id": "A11",
+   "nom": "Antenne Soukra",
+   "lat": 36.885,
+   "lon": 10.24,
+   "cout_kTND": 160,
+   "rayon_km": 4.0,
+   "capacite_gbps": 3.0,
+   "cout_batterie_kTND": 20
+  }
+ ],
+ "datacenters": [
+  {
+   "id": "D1",
+   "nom": "Data center Charguia",
+   "lat": 36.845,
+   "lon": 10.205,
+   "capacite_gbps": 10.0,
+   "cout_serveur_kTND": 40,
+   "capa_serveur_gbps": 0.5,
+   "steg_max_mwh": 600,
+   "solaire_max_mwh": 150,
+   "cout_groupe_secours_kTND": 90
+  },
+  {
+   "id": "D2",
+   "nom": "Data center Ben Arous",
+   "lat": 36.76,
+   "lon": 10.24,
+   "capacite_gbps": 5.0,
+   "cout_serveur_kTND": 40,
+   "capa_serveur_gbps": 0.5,
+   "steg_max_mwh": 300,
+   "solaire_max_mwh": 100,
+   "cout_groupe_secours_kTND": 70
+  },
+  {
+   "id": "D3",
+   "nom": "Data center Bardo",
+   "lat": 36.805,
+   "lon": 10.13,
+   "capacite_gbps": 3.0,
+   "cout_serveur_kTND": 45,
+   "capa_serveur_gbps": 0.5,
+   "steg_max_mwh": 180,
+   "solaire_max_mwh": 80,
+   "cout_groupe_secours_kTND": 60
+  }
+ ],
+ "energie": [
+  {
+   "source": "STEG (réseau)",
+   "code": "steg",
+   "prix_kTND_par_mwh": 0.25,
+   "co2_t_par_mwh": 0.5
+  },
+  {
+   "source": "Solaire",
+   "code": "solaire",
+   "prix_kTND_par_mwh": 0.1,
+   "co2_t_par_mwh": 0.0
+  },
+  {
+   "source": "Groupe électrogène",
+   "code": "diesel",
+   "prix_kTND_par_mwh": 0.45,
+   "co2_t_par_mwh": 0.8
+  }
+ ],
+ "params": {
+  "cout_transport_kTND_par_gbps_km": 1.0,
+  "cout_debordement_kTND_par_gbps": 60,
+  "croissance": [
+   1.0,
+   1.15,
+   1.3,
+   1.5
+  ],
+  "cout_fixe_extension_kTND": 25,
+  "serveurs_max_par_trimestre": 10,
+  "cout_cloud_kTND_par_gbps": 45,
+  "penalite_non_couverture_kTND_par_gbps": 500,
+  "penalite_non_servi_kTND_par_gbps": 300,
+  "nb_semaines": 8,
+  "equipes_par_semaine": 2,
+  "budget_installation_semaine_kTND": 380,
+  "conso_mwh_par_gbps": 40,
+  "co2_max_t": 1500,
+  "prix_credit_carbone_kTND_par_t": 0.15,
+  "budget_secours_kTND": 200
+ }
+}

@@ -1,0 +1,7 @@
+gurobipy>=11.0
+streamlit>=1.32
+streamlit-folium>=0.20
+folium>=0.15
+plotly>=5.18
+pandas>=2.0
+openpyxl>=3.1

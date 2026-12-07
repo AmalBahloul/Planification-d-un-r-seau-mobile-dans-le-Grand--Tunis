@@ -1,0 +1,4 @@
+source,code,prix_kTND_par_mwh,co2_t_par_mwh
+STEG (réseau),steg,0.25,0.5
+Solaire,solaire,0.1,0.0
+Groupe électrogène,diesel,0.45,0.8

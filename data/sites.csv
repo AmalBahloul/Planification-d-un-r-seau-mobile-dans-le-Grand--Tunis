@@ -1,0 +1,12 @@
+id,nom,lat,lon,cout_kTND,rayon_km,capacite_gbps,cout_batterie_kTND
+A1,Antenne Kasbah,36.8,10.172,180,4.5,4.5,30
+A2,Antenne Menzah,36.848,10.178,200,4.5,4.5,30
+A3,Antenne Ariana,36.87,10.205,190,4.5,4.5,30
+A4,Antenne Lac,36.838,10.248,210,4.5,4.5,30
+A5,Antenne Marsa,36.87,10.315,170,4.5,4.5,25
+A6,Antenne Bardo,36.808,10.135,175,4.5,4.5,30
+A7,Antenne Ben Arous,36.75,10.225,185,4.5,4.5,30
+A8,Antenne Radès,36.76,10.295,165,5.5,4.0,25
+A9,Antenne Manouba,36.805,10.1,150,4.0,3.0,20
+A10,Antenne Goulette,36.825,10.295,140,4.0,3.0,20
+A11,Antenne Soukra,36.885,10.24,160,4.0,3.0,20

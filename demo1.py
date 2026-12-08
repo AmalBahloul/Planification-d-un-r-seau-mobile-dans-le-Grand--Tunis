@@ -2,7 +2,7 @@
 DÉMO DU MODULE 1 — Choix des antennes (PLNE, problème de couverture)
 
 À lancer depuis le dossier du projet :
-    python demo_m1.py
+    python demo1.py
 
 La démo montre, étape par étape :
   1. les données utilisées (quartiers, antennes candidates) ;
@@ -73,8 +73,7 @@ for j in J:
 # 6. Carte (optionnelle) ---------------------------------------------------
 try:
     import folium
-    carte = folium.Map(location=[36.82, 10.21], zoom_start=11, tiles="OpenStreetMap")
-    for s in sites.itertuples():
+    carte = folium.Map(location=[36.82, 10.21], zoom_start=11, tiles="cartodbpositron")    for s in sites.itertuples():
         ok = s.id in r["installees"]
         folium.Circle([s.lat, s.lon], radius=s.rayon_km * 1000, color="black" if ok else "gray",
                       fill=ok, fill_opacity=0.08, weight=1 if ok else 0.5, dash_array=None if ok else "4").add_to(carte)

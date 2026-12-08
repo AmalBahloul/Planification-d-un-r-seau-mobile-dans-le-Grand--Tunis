@@ -73,7 +73,8 @@ for j in J:
 # 6. Carte (optionnelle) ---------------------------------------------------
 try:
     import folium
-    carte = folium.Map(location=[36.82, 10.21], zoom_start=11, tiles="cartodbpositron")    for s in sites.itertuples():
+    carte = folium.Map(location=[36.82, 10.21], zoom_start=11,tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",attr="Esri")    
+    for s in sites.itertuples():
         ok = s.id in r["installees"]
         folium.Circle([s.lat, s.lon], radius=s.rayon_km * 1000, color="black" if ok else "gray",
                       fill=ok, fill_opacity=0.08, weight=1 if ok else 0.5, dash_array=None if ok else "4").add_to(carte)
